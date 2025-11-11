@@ -19,7 +19,7 @@ public class DateClient {
     
     public static void main(String[] args) {
         try {
-            Socket sock = new Socket("10.10.13.183", 6013);
+            Socket sock = new Socket("127.0.0.1", 6013);
             
             //Recibe los datos del servidor
             InputStream in = sock.getInputStream();
